@@ -11,7 +11,7 @@
         href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
         rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
@@ -20,23 +20,22 @@
             <img src="./images/specreach-removebg-preview 1.png" alt="Specreach Logo">
             <h2>SPECREACH</h2>
         </div>
-        <nav>
-            <a href="#">Home</a>
-            <a href="#">Services</a>
-            <a href="#">Work</a>
-            <a href="#">About</a>
-
-            <div class="nav-btn"><a href="contact">Contact</a></div>
-
-
-
-
-
+        <nav id="nav-menu">
+            <a href="#home">Home</a>
+            <a href="#services">Services</a>
+            <a href="#work">Work</a>
+            <a href="#about">About</a>
+            <div class="nav-btn"><a href="#contact">Contact</a></div>
         </nav>
+        <div class="hamburger" id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
     </header>
 
     <main>
-        <section class="hero">
+        <section class="hero" id="home">
             <div class="hero-content">
                 <div class="badge">START SMALL, END BIG</div>
                 <h1>Elevate Your Brand With Us!</h1>
@@ -46,102 +45,210 @@
                     strategies and connecting you with our audience around the clock.
                 </p>
                 <div class="cta-buttons">
-                    <button class="primary-btn">Contact us Today <span class="material-symbols-outlined">
-                            arrow_forward
-                        </span></button>
+                    <button class="primary-btn">Contact us Today <span class="material-symbols-outlined">arrow_forward</span></button>
                     <button class="secondary-btn">Our Services</button>
                 </div>
             </div>
             <div class="hero-image">
-                <img src="./images/heroo 1.png" alt="">
+                <img src="./images/heroo 1.png" alt="Hero Image">
             </div>
-
         </section>
 
-
-
-        <section class="offers">
+        <section class="offers scroll-animate" id="services">
             <div class="offer-title">
                 <h2>What We Offer</h2>
-                <p>Comprehensive advertising solutions to help your business stand out and grow. Let’s take your
-                    business to<br>
-                    the next level!</p>
+                <p>Comprehensive advertising solutions to help your business stand out and grow. Let's take your
+                    business to the next level!</p>
             </div>
             <div class="offer-cards">
-                <div class="offer-card">
-                    <span class="material-symbols-outlined">
-                        palette
-                    </span>
+                <div class="offer-card scroll-animate">
+                    <span class="material-symbols-outlined">palette</span>
                     <h3>Eye-Catching Flyers & Graphics</h3>
-                    <p>Develop a strong brand identity and positioning to differentiate your business in the market.
-                    </p>
+                    <p>Develop a strong brand identity and positioning to differentiate your business in the market.</p>
                 </div>
-                <div class="offer-card">
+                <div class="offer-card scroll-animate">
                     <span class="material-symbols-outlined">edit</span>
                     <h3>Engaging Content Creation</h3>
-                    <p>Develop a strong brand identity and positioning to differentiate your business in the market.
-                    </p>
+                    <p>Develop a strong brand identity and positioning to differentiate your business in the market.</p>
                 </div>
-                <div class="offer-card">
+                <div class="offer-card scroll-animate">
                     <span class="material-symbols-outlined">campaign</span>
                     <h3>Social Media Management</h3>
-                    <p>Develop a strong brand identity and positioning to differentiate your business in the market.
-                    </p>
+                    <p>Develop a strong brand identity and positioning to differentiate your business in the market.</p>
                 </div>
-                <div class="offer-card">
+                <div class="offer-card scroll-animate">
                     <span class="material-symbols-outlined">ads_click</span>
                     <h3>Targeted Ads campaigns</h3>
-                    <p>Develop a strong brand identity and positioning to differentiate your business in the market.
-                    </p>
+                    <p>Develop a strong brand identity and positioning to differentiate your business in the market.</p>
                 </div>
-                <div class="offer-card">
+                <div class="offer-card scroll-animate">
                     <span class="material-symbols-outlined">record_voice_over</span>
                     <h3>Engaging Voiceovers</h3>
-                    <p>Develop a strong brand identity and positioning to differentiate your business in the market.
-                    </p>
+                    <p>Develop a strong brand identity and positioning to differentiate your business in the market.</p>
                 </div>
-                <div class="offer-card">
-                    <span class="material-symbols-outlined">
-                        support_agent
-                    </span>
+                <div class="offer-card scroll-animate">
+                    <span class="material-symbols-outlined">support_agent</span>
                     <h3>24/7 Support</h3>
-                    <p>Develop a strong brand identity and positioning to differentiate your business in the market.
-                    </p>
+                    <p>Develop a strong brand identity and positioning to differentiate your business in the market.</p>
                 </div>
             </div>
         </section>
 
-
-        <section class="features">
-            <div class="features-title">
+        <section class="features" id="work">
+            <div class="features-title scroll-animate">
                 <h2>Featured Work</h2>
                 <p>Explore our portfolio of successful Campaigns and brand transformations.</p>
             </div>
 
             <div class="feature-cards">
-                <div class="feature-card">
-                    <img src="./images/strategy.jpg" alt="image">
+                <div class="feature-card scroll-animate-left">
+                    <img src="./images/digital marketing.jpg" alt="Brand Strategy">
                     <p>Brand Strategy</p>
                     <h3>Digital Revolution</h3>
                 </div>
-                <div class="feature-card">
-                    <img src="./images/digital marketing.jpg" alt="image">
+                <div class="feature-card scroll-animate-right">
+                    <img src="./images/tech inovation.jpg" alt="Digital Marketing">
                     <p>Digital Marketing</p>
-                    <h3>Tech Inovation</h3>
+                    <h3>Tech Innovation</h3>
                 </div>
-                <div class="feature-card">
-                    <img src="./images/creative.jpg" alt="image">
+                <div class="feature-card scroll-animate-left">
+                    <img src="./images/creative.jpg" alt="Content Creation">
                     <p>Content creation</p>
                     <h3>Creative vision</h3>
                 </div>
-                <div class="feature-card">
-                    <img src="./images/social media.jpg" alt="image">
+                <div class="feature-card scroll-animate-right">
+                    <img src="./images/social media.jpg" alt="Social Media">
                     <p>Social media</p>
                     <h3>Social Momentum</h3>
                 </div>
             </div>
         </section>
+
+        <section class="about" id="about">
+            <div class="about-image scroll-animate-left">
+                <img src="./images/specreachh 1.png" alt="About Specreach">
+            </div>
+
+            <div class="about-content scroll-animate-right">
+                <h1 class="title">About Specreach</h1>
+                <p>At SPECREACH ADVERTISING BRAND, our motto is simple, "START SMALL, END
+                    BIG". We believe every great brands start with a vision, and we are here to help
+                    you transform that vision into reality.
+
+                    With our 24/7 commitment to your success, we craft strategies, create buzz, and
+                    connect you with your audience around the clock. Reaching you 24/7, that is our
+                    promise</p>
+
+                <div class="awards-grid">
+                    <div class="award scroll-animate">
+                        <span class="material-symbols-outlined">editor_choice</span>
+                        <p>1+</p>
+                        <h3>Awards won</h3>
+                    </div>
+                    <div class="award scroll-animate">
+                        <span class="material-symbols-outlined">handshake</span>
+                        <p>10+</p>
+                        <h3>Happy Clients</h3>
+                    </div>
+                    <div class="award scroll-animate">
+                        <span class="material-symbols-outlined">task_alt</span>
+                        <p>20+</p>
+                        <h3>Projects Delivered</h3>
+                    </div>
+                    <div class="award scroll-animate">
+                        <span class="material-symbols-outlined">history</span>
+                        <p>2+</p>
+                        <h3>Years Of Experience</h3>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact-section scroll-animate" id="contact">
+            <div class="contact-content">
+                <h2>Let's <span>create something amazing</span></h2>
+                <p>
+                    Ready to elevate your brand? Slide into our DMs or contact us today!
+                    We're available 24/7 to help your business thrive.
+                </p>
+
+                <div class="contact-details">
+                    <div class="detail">
+                        <span class="material-symbols-outlined">mail</span>
+                        <div>
+                            <p>Email</p>
+                            <h4>specgee391@gmail.com</h4>
+                        </div>
+                    </div>
+
+                    <div class="detail">
+                        <span class="material-symbols-outlined">call</span>
+                        <div>
+                            <p>Phone</p>
+                            <h4>+234 916 889 5424</h4>
+                        </div>
+                    </div>
+
+                    <div class="detail">
+                        <span class="material-symbols-outlined">location_on</span>
+                        <div>
+                            <p>Location</p>
+                            <h4>UNIBEN</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-form">
+                <form id="contactForm">
+                    <label for="name">FullName</label>
+                    <input type="text" id="name" placeholder="Jane Doe" required />
+
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" placeholder="Jane@example.com" required />
+
+                    <label for="message">Message</label>
+                    <textarea id="message" placeholder="Tell us about your project..." required></textarea>
+
+                    <button type="submit">Send Message</button>
+                </form>
+            </div>
+        </section>
     </main>
+    
+    <footer>
+        <div class="footer-container">
+            <div class="footer-brand">
+                <img src="./images/specreach-removebg-preview 1.png" alt="Specreach Logo">
+                <h3>SPECREACH</h3>
+            </div>
+
+            <div class="footer-services">
+                <h4>SERVICES</h4>
+                <p>Flyers & Graphics</p>
+                <p>Content Creation</p>
+                <p>Social Media Management</p>
+                <p>Ads Campaign</p>
+                <p>Voiceovers</p>
+            </div>
+            <div class="sections">
+                <h4>Company</h4>
+                <p>About Us</p>
+                <p>Our Work</p>
+                <p>Careers</p>
+                <p>Contact</p>
+            </div>
+            <div class="social-links">
+                <h4>Follow us</h4>
+                <a href="https://www.tiktok.com/@life_with_specgee?_r=1&_t=ZS-92FPshJZTJx"><i class="fa-brands fa-tiktok"></i></a>
+                <a href="https://www.instagram.com/spec_gee?igsh=MW9uYTF0a250amJ0eg=="><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://wa.me/qr/57HPKBERUEVYE1"><i class="fa-brands fa-whatsapp"></i></a>
+            </div>
+        </div>
+    </footer>
+    
+    <script src="https://kit.fontawesome.com/e43e5fd14a.js" crossorigin="anonymous"></script>
+    <script src="script.js"></script>
 </body>
 
 </html>
