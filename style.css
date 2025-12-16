@@ -271,7 +271,7 @@ h1 {
     flex-wrap: wrap;
 }
 
-.primary-btn {
+.primary-btn  {
     background-color: var(--accent-color);
     color: var(--secondary-color);
     border: none;
@@ -284,6 +284,10 @@ h1 {
     display: flex;
     align-items: center;
     gap: 8px;
+}
+.primary-btn a {
+    text-decoration: none;
+    color: var(--secondary-color);
 }
 
 .primary-btn:hover {
@@ -301,6 +305,12 @@ h1 {
     font-weight: 600;
     cursor: pointer;
     transition: all 0.3s ease;
+}
+.secondary-btn a{
+    text-decoration: none;
+}
+.secondary-btn a{
+    color: var(--secondary-color);
 }
 
 .secondary-btn:hover {
@@ -676,7 +686,7 @@ h4 {
 .social-links a {
     display: inline-block;
     margin-right: 15px;
-    color: var(--accent-color);
+    color: var(--logo-color);
     font-size: 24px;
     transition: transform 0.3s ease;
 }

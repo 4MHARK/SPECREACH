@@ -36,21 +36,38 @@
         });
         
         // Contact Form Submission
-        const contactForm = document.getElementById('contactForm');
-        
-        contactForm.addEventListener('submit', (e) => {
+
+        const   form = document.getElementById("contactForm");
+        form.addEventListener("submit", async (e) => {
             e.preventDefault();
-            
-            const name = document.getElementById('name').value;
-            const email = document.getElementById('email').value;
-            const message = document.getElementById('message').value;
-            
-            // Simple validation
-            if (name && email && message) {
-                alert(`Thank you, ${name}! Your message has been sent. We'll get back to you at ${email} soon!`);
-                contactForm.reset();
-            }
+            const data = {
+                name: form.name.value,
+                email: form.email.value,
+                message: form.message .value,
+            };
+            const res = await fetch("https://formspree.io/f/xovgoyne", {
+                method: "POST",
+                headers: { "Content-Type": "application/json", Accept: "application/json" },
+                body: JSON.stringify(data),
+            });
+            if (res.ok) form.reset();
         });
+
+        // const contactForm = document.getElementById('contactForm');
+        
+        // contactForm.addEventListener('submit', (e) => {
+        //     e.preventDefault();
+            
+        //     const name = document.getElementById('name').value;
+        //     const email = document.getElementById('email').value;
+        //     const message = document.getElementById('message').value;
+            
+        //     // Simple validation
+        //     if (name && email && message) {
+        //         alert(`Thank you, ${name}! Your message has been sent. We'll get back to you at ${email} soon!`);
+        //         contactForm.reset();
+        //     }
+        // });
         
         // Smooth scroll for anchor links
         document.querySelectorAll('a[href^="#"]').forEach(anchor => {
